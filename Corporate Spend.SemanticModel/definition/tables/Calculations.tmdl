@@ -52,7 +52,11 @@ table Calculations
 		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
 
 	/// Dollar variance of Actual vs. the second Latest Estimate (LE2) forecast: [Actual] - [LE2]. Positive means Actual came in above the LE2 forecast.
+<<<<<<< HEAD
 	measure 'Var to LE2' = [Actual]-[LE2]*3
+=======
+	measure 'Var to LE2' = [Actual]-[LE2]*100
+>>>>>>> ef1af8dd93c72a59f59c7a3636975f739068b65e
 		formatString: \$#,0;(\$#,0);\$#,0
 		lineageTag: 3e08a45a-a2dd-40f2-b0cc-2519bd7bfe97
 
