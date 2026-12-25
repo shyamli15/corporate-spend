@@ -119,6 +119,9 @@ table Calculations
 			```
 		lineageTag: cb2d076b-ae7f-44e0-aa4f-ad4c60c97334
 
+	measure 'trial mes' = "Trial measure"
+		lineageTag: 1ba47eb2-b3dd-4a0d-b3f7-76f55fb6e53c
+
 	/// Date the spend was booked on. Hidden - use the Date dimension in reports so time intelligence works.
 	column Date
 		dataType: dateTime
