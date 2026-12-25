@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.5.0/schema.json",
   "name": "51517b950503686cead1",
   "position": {
     "x": 958.88888888888891,
@@ -70,10 +70,10 @@
                       "Entity": "IT Area"
                     }
                   },
-                  "Property": "IT Sub Area"
+                  "Property": "IT Area"
                 }
               },
-              "queryRef": "IT Area.IT Sub Area",
+              "queryRef": "IT Area.IT Area",
               "active": true
             },
             {
@@ -84,10 +84,10 @@
                       "Entity": "IT Area"
                     }
                   },
-                  "Property": "IT Area"
+                  "Property": "IT Sub Area"
                 }
               },
-              "queryRef": "IT Area.IT Area",
+              "queryRef": "IT Area.IT Sub Area",
               "active": true
             },
             {
@@ -179,28 +179,6 @@
           },
           {
             "queryRefs": [
-              "IT Area.IT Sub Area"
-            ],
-            "isCollapsed": true,
-            "identityKeys": [
-              {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "IT Area"
-                    }
-                  },
-                  "Property": "IT Sub Area"
-                }
-              }
-            ],
-            "isPinned": true,
-            "AIInformation": {
-              "method": "MaxSplit"
-            }
-          },
-          {
-            "queryRefs": [
               "IT Area.IT Area"
             ],
             "isCollapsed": true,
@@ -213,6 +191,28 @@
                     }
                   },
                   "Property": "IT Area"
+                }
+              }
+            ],
+            "isPinned": true,
+            "AIInformation": {
+              "method": "MaxSplit"
+            }
+          },
+          {
+            "queryRefs": [
+              "IT Area.IT Sub Area"
+            ],
+            "isCollapsed": true,
+            "identityKeys": [
+              {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "IT Area"
+                    }
+                  },
+                  "Property": "IT Sub Area"
                 }
               }
             ],
@@ -266,7 +266,7 @@
                       "identityValues": [
                         {
                           "Literal": {
-                            "Value": "'Productivity'"
+                            "Value": "'Infrastructure'"
                           }
                         }
                       ],
@@ -488,12 +488,12 @@
                             "Entity": "IT Area"
                           }
                         },
-                        "Property": "IT Sub Area"
+                        "Property": "IT Area"
                       }
                     },
                     "Right": {
                       "Literal": {
-                        "Value": "'Productivity'"
+                        "Value": "'Infrastructure'"
                       }
                     }
                   }
@@ -569,12 +569,12 @@
                             "Entity": "IT Area"
                           }
                         },
-                        "Property": "IT Sub Area"
+                        "Property": "IT Area"
                       }
                     },
                     "Right": {
                       "Literal": {
-                        "Value": "'Productivity'"
+                        "Value": "'Infrastructure'"
                       }
                     }
                   }
@@ -591,12 +591,12 @@
                             "Entity": "IT Area"
                           }
                         },
-                        "Property": "IT Area"
+                        "Property": "IT Sub Area"
                       }
                     },
                     "Right": {
                       "Literal": {
-                        "Value": "'Infrastructure'"
+                        "Value": "'Productivity'"
                       }
                     }
                   }

@@ -10,7 +10,7 @@ table Calculations
 		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
 
 	/// YTD spend for the Actual scenario. Equivalent to [Amount] filtered to ScenarioDescription = 'Actual'.
-	measure Actual = CALCULATE([Amount], Scenario[ScenarioDescription]="Actual")
+	measure Actual = CALCULATE([Amount], Scenario[ScenarioDescription]="Actual")*100
 		formatString: \$#,0;(\$#,0);\$#,0
 		lineageTag: 19e8393c-8c13-4477-b42a-d72778269933
 
