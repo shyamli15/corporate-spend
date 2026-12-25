@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Corporate Spend"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "2c18cd49-0cb7-4370-bb8c-0fb456728e26"
+  }
+}
